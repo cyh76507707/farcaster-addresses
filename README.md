@@ -45,4 +45,4 @@ The tool uses the Neynar API endpoint `/v2/farcaster/user/by_username` to fetch 
 - Next.js 14
 - TypeScript
 - Tailwind CSS
-- Lucide React (for icons) 
+- Lucide React (for icons)
