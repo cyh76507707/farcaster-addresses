@@ -36,6 +36,10 @@ npm run dev
 2. Click "Get Addresses" to fetch the primary wallet addresses
 3. Use the "Copy" button to copy the results to your clipboard
 
+## Security Notes
+
+⚠️ **Important**: Never commit your actual API key to version control. The `.env.local` file is automatically ignored by Git to prevent accidental exposure of sensitive information.
+
 ## API
 
 The tool uses the Neynar API endpoint `/v2/farcaster/user/by_username` to fetch user information and extract the primary wallet address from the verified addresses.
